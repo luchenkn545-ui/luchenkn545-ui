@@ -1,4 +1,4 @@
-## Hi there 👋
+# Hi, I am Chen Lu. I am participating in Global Hack Week: Open Source Week, learning GitHub and open source workflows.## Hi there 👋
 
 <!--
 **luchenkn545-ui/luchenkn545-ui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
